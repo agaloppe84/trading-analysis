@@ -1,0 +1,41 @@
+# Env
+.env
+.env.*
+!.env.example
+
+# Python
+services/api/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+apps/web/node_modules/
+apps/web/dist/
+apps/web/.vite/
+
+# Caches projet
+.cache/
+.local/
+.tmp/
+
+# Data / DB locales
+data/state/*.sqlite
+data/state/*.sqlite-*
+data/analytics/*.duckdb
+data/analytics/*.duckdb-*
+data/market/*
+data/backtests/*
+
+# Logs
+logs/*
+
+# macOS
+.DS_Store
+
+# Secrets
+*.key
+*.pem
+*.p12
